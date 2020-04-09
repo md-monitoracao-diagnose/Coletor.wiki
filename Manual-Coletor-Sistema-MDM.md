@@ -1,6 +1,6 @@
 # Manual de utilização do Coletor de dados
 * [Introdução](#introdução)
-* [Conhecendo o sistema](#conhecendo_o_sistema)
+* [Conhecendo o sistema](#conhecendo o sistema)
 
 
 ## Introdução
