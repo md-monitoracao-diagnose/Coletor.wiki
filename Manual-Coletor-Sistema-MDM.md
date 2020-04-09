@@ -18,7 +18,9 @@ O sistema MDM, que é um componente fundamental da coleta de dados, permite a in
 Nesta seção serão apresentadas as funções de utilização do sistema.
 ### Acesso ao Sistema
 Ao abrir o sistema, a seguinte interface será exibida:
+
 (colocar imagem)
+
 Caso já esteja configurado o acesso ao Sistema MDM, o usuário poderá inserir suas credenciais de acesso e realizar login no coletor. Caso o acesso ainda não esteja configurado, consulte a seção “2.2.2 – Configurar acesso ao MDM”.
 
 Os botões da interface contam com as seguintes funções:
