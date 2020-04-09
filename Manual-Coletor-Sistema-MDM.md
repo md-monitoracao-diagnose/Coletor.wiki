@@ -83,4 +83,4 @@ Após selecionar a(s) rota(s) desejada(s), clique na seta para avançar.
 
 1. Condições para a disponibilidade da rota
 As rotas somente ficarão disponíveis se:
-* * * * * * * * O turno do usuário logado seja o mesmo turno associado à rota;
+* O turno do usuário logado seja o mesmo turno associado à rota;
