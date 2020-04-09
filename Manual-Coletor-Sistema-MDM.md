@@ -64,3 +64,4 @@ Encerra a aplicação.
 Após realizar o login no sistema, será exibida uma tela de boas vindas, contendo as seguintes opções:
 * “Nova Coleta de dados”:  Ao clicar sobre esta opção, um submenu será exibido, com as seguintes opções:
 * * “Obter nova lista de rotas”: O coletor tentará comunicar-se com o servidor MDM para obter uma lista de rotas disponíveis para iniciar do zero. Rotas que já tenham sido iniciadas ou estejam em execução por outro usuário aparecerão como indisponíveis.
+* * “As rotas já estão neste dispositivo”: Neste modo o coletor não necessitará comunicar-se com o servidor MDM, tentando assim encontrar uma lista de rotas que já tenha sido previamente transferida, também para iniciar do zero. Rotas que já tenham sido iniciadas neste dispositivo aparecerão como indisponíveis.
