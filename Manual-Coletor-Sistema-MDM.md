@@ -1,4 +1,7 @@
 # Manual de utilização do Coletor de dados
+* [Introdução](#introdução)
+
+
 ## Introdução
 ### Sobre este manual
 Este manual de utilização tem como objetivo fornecer as instruções básicas para utilização do software desenvolvido pela M&D Monitoração e Diagnose LTDA.
