@@ -1,3 +1,4 @@
+## Conhecendo o Sistema
 Nesta seção serão apresentadas as funções de utilização do sistema.
 ### Acesso ao Sistema
 Ao abrir o sistema, a seguinte interface será exibida:
