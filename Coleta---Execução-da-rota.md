@@ -36,9 +36,11 @@ Caso o valor de RMS esteja fora da faixa de validação, será colorido com a co
 * Figura 17: Coleta dinâmica concluída
 Ao término da coleta, é possível ainda aplicar um zoom nos gráficos para analisar os resultados com maior clareza, bastando dar um duplo clique em qualquer um dos gráficos.
 Figura 18: Zoom aplicado nos gráficos
+
     4. Diagrama de coleta de dados dinâmicos
 O diagrama a seguir ilustra o processo de coleta de dados de vibração.
 *Figura 19: Coleta de dados dinâmicos
+
     5. Diagrama de fluxo da rota
 O diagrama a seguir ilustra os tipos de entrada de dados possíveis, descritos acima.
 *Figura 20: Diagrama de fluxo da rota
