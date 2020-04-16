@@ -1,4 +1,4 @@
-# Configuração de Coleta para um Ponto Monitorado Sensitivo
+# Ponto Monitorado Sensitivo
 
 Nesta seção, serão apresentadas opções de configuração no MDM para ponto monitorado sensitivo.
 
