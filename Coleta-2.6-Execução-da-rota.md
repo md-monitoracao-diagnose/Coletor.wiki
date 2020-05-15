@@ -79,6 +79,7 @@ O diagrama a seguir ilustra os tipos de entrada de dados possíveis, descritos a
 
 * Figura 22: Anexos
 
+![alt text](https://drive.google.com/open?id=1Jle5-PJIAVpT9z6EcSVqykucmDgdOiJT)
 * Figura 23: Imagem Capturada com o coletor
 
 * Figura 24: Gravação de áudio
